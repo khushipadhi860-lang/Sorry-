@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Mummy ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+}
+
+.slider{
+    width:400%;
+    height:100vh;
+    display:flex;
+    animation:slideShow 20s infinite;
+}
+
+.slide{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:30px;
+}
+
+.slide h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    animation:pop 2s infinite;
+}
+
+.slide p{
+    font-size:1.5rem;
+    max-width:800px;
+    line-height:1.8;
+}
+
+.slide:nth-child(1){
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+
+.slide:nth-child(2){
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.slide:nth-child(3){
+    background:linear-gradient(135deg,#43cea2,#185a9d);
+}
+
+.slide:nth-child(4){
+    background:linear-gradient(135deg,#f7971e,#ffd200);
+}
+
+@keyframes slideShow{
+    0%,20%{transform:translateX(0);}
+    25%,45%{transform:translateX(-100vw);}
+    50%,70%{transform:translateX(-200vw);}
+    75%,95%{transform:translateX(-300vw);}
+    100%{transform:translateX(0);}
+}
+
+@keyframes pop{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.15);}
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:30px;
+    animation:float 8s linear infinite;
+    opacity:.7;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+    }
+}
+
+.promise{
+    font-size:2rem;
+    margin-top:25px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 30px white,0 0 50px white;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:5%;animation-delay:0s;">❤️</div>
+<div class="heart" style="left:20%;animation-delay:2s;">❤️</div>
+<div class="heart" style="left:35%;animation-delay:4s;">❤️</div>
+<div class="heart" style="left:50%;animation-delay:1s;">❤️</div>
+<div class="heart" style="left:65%;animation-delay:3s;">❤️</div>
+<div class="heart" style="left:80%;animation-delay:5s;">❤️</div>
+<div class="heart" style="left:95%;animation-delay:6s;">❤️</div>
+
+<div class="slider">
+
+    <div class="slide">
+        <h1>Sorry Mummy ❤️</h1>
+        <p>
+            I know I made mistakes and hurt you.
+            I am truly sorry from the bottom of my heart.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h1>Please Forgive Me 🙏</h1>
+        <p>
+            You always care for me, support me and love me.
+            I never want to make you sad again.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h1>I Promise ✨</h1>
+        <p>
+            I will be a good boy.<br>
+            I will do all my work.<br>
+            I will listen to everything you say.<br>
+            I will not repeat my mistakes.
+        </p>
+    </div>
+
+    <div class="slide">
+        <h1>Love You Mummy ❤️</h1>
+        <p>
+            Thank you for always being there for me.
+            You are the best mummy in the world.
+        </p>
+        <div class="promise">
+            I Promise I Will Make You Proud ❤️
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
